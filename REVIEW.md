@@ -13,4 +13,4 @@ A reviewer who did not write the plugin reads it at the exact commit in the entr
 
 A new version is a new commit, so it is checked again. An MCP server can change without a new commit, so its tools are looked at again from time to time.
 
-To report a problem with a listed plugin, write to hello@shamwari.ai. Do not put private details in a public issue.
+To report a problem with a listed plugin, write to <hello@shamwari.ai>. Do not put private details in a public issue.
