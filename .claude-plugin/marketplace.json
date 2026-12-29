@@ -41,7 +41,7 @@
         "source": "git-subdir",
         "url": "https://github.com/shamwari-ai/marketplace.git",
         "path": "plugins/human-resources",
-        "sha": "8733ece46868705b71dde4d92a1ef24a94ff1e3d"
+        "sha": "8d5b9fb924df1bb78763469ada7358169dcbd528"
       },
       "metadata": {
         "canSee": "What you type or paste into the chat when one of its skills helps with the answer. It has no online tools and sends nothing to Anthropic or another company by itself. Leave out names, ID numbers and other private details of your staff.",
@@ -61,7 +61,7 @@
         "source": "git-subdir",
         "url": "https://github.com/shamwari-ai/marketplace.git",
         "path": "plugins/operations",
-        "sha": "8733ece46868705b71dde4d92a1ef24a94ff1e3d"
+        "sha": "8d5b9fb924df1bb78763469ada7358169dcbd528"
       },
       "metadata": {
         "canSee": "What you type or paste into the chat when one of its skills helps with the answer. It has no online tools and sends nothing to Anthropic or another company by itself.",
@@ -81,7 +81,7 @@
         "source": "git-subdir",
         "url": "https://github.com/shamwari-ai/marketplace.git",
         "path": "plugins/marketing",
-        "sha": "8733ece46868705b71dde4d92a1ef24a94ff1e3d"
+        "sha": "8d5b9fb924df1bb78763469ada7358169dcbd528"
       },
       "metadata": {
         "canSee": "What you type or paste into the chat when one of its skills helps with the answer. It has no online tools and sends nothing to Anthropic or another company by itself.",
