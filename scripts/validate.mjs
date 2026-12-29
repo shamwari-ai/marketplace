@@ -18,9 +18,19 @@ const FIELDS = [
   "source",
   "metadata",
 ];
-// Invisible characters can hide instructions from a reviewer.
-export const HIDDEN =
-  /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]|[\u{e0000}-\u{e0fff}]/u;
+// Invisible characters can hide instructions from a reviewer. Emoji may keep the two they are built with.
+const UNSEEN =
+  /[^\P{C}\n\t]|[\p{Zl}\p{Zp}]|\p{Default_Ignorable_Code_Point}|[\p{Zs}--\x20]|\u2800/v;
+const EMOJI = /\p{Extended_Pictographic}\ufe0f?(\u200d\p{Extended_Pictographic}\ufe0f?)*/gu;
+export const hidden = (text) => UNSEEN.test(text.replaceAll("\r\n", "\n").replace(EMOJI, ""));
+
+/** Every text in a parsed JSON value, so that an escape such as "\u200b" is seen as the character it stands for. */
+export const texts = (v) =>
+  typeof v === "string"
+    ? [v]
+    : v !== null && typeof v === "object"
+      ? Object.entries(v).flatMap(([k, x]) => [k, ...texts(x)])
+      : [];
 
 const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
 const text = (v, max) => typeof v === "string" && v.trim().length > 0 && v.length <= max;
@@ -28,13 +38,14 @@ const text = (v, max) => typeof v === "string" && v.trim().length > 0 && v.lengt
 /** Every problem found, as plain sentences. An empty list means the file is good. */
 export function problems(raw) {
   const out = [];
-  if (HIDDEN.test(raw)) out.push("The file contains hidden characters.");
+  if (hidden(raw)) out.push("The file contains hidden characters.");
   let list;
   try {
     list = JSON.parse(raw);
   } catch (e) {
     return [...out, `The file is not valid JSON: ${e.message}`];
   }
+  if (texts(list).some(hidden)) out.push("A text in the file hides characters behind an escape.");
   if (!isObject(list) || !Array.isArray(list.plugins))
     return [...out, 'The file needs a "plugins" list.'];
   if (list.name !== "shamwari-marketplace")

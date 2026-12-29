@@ -13,7 +13,7 @@ Create a step-by-step operational runbook for a recurring task or procedure.
 
 ## Output
 
-```markdown
+````markdown
 ## Runbook: [Task Name]
 **Owner:** [Team/Person] | **Frequency:** [Daily/Weekly/Monthly/As Needed]
 **Last Updated:** [Date] | **Last Run:** [Date]
@@ -63,7 +63,7 @@ Create a step-by-step operational runbook for a recurring task or procedure.
 | Date | Run By | Notes |
 |------|--------|-------|
 | [Date] | [Person] | [Any issues or observations] |
-```
+````
 
 ## Tips
 

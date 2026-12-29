@@ -1,7 +1,7 @@
 {
   "name": "human-resources",
   "displayName": "HR",
-  "version": "1.3.0",
+  "version": "1.3.0-shamwari.1",
   "description": "Hiring, onboarding, reviews, pay and people reports. Nine skills, adapted from Anthropic's HR plugin.",
   "author": {
     "name": "Shamwari",

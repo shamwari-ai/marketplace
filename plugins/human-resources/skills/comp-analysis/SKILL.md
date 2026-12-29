@@ -9,7 +9,7 @@ metadata:
 
 # Comp analysis
 
-Analyze compensation data for benchmarking, band placement, and planning. Helps benchmark compensation against market data for hiring, retention, and equity planning.
+Analyze compensation data for benchmarking, band placement, and planning. Compares pay with the figures the person gives, for hiring, retention, and equity planning.
 
 ## What I Need From You
 
@@ -17,7 +17,7 @@ Analyze compensation data for benchmarking, band placement, and planning. Helps 
 "What should we pay a Senior Software Engineer in Harare?"
 
 **Option B: Your comp data**
-Paste your comp bands as text. I'll analyze placement, identify outliers, and compare to market.
+Paste your comp bands as text. I'll analyze placement and identify outliers.
 
 **Option C: Equity modeling**
 "Model a refresh grant of 10K shares over 4 years at a $50 stock price."
@@ -38,18 +38,17 @@ Paste your comp bands as text. I'll analyze placement, identify outliers, and co
 - **Industry**: Tech vs. finance vs. healthcare
 
 ### Data Sources
-- Use the salary data the person gives, and public data only where its source can be named
-- With neither, say that there are no benchmarks to give. Never make up salary figures
+- Use only the salary data the person gives. If there is none, say that there are no benchmarks to give, and where such figures can be found (salary surveys, job adverts, employer bodies). Never make up salary figures
 - Always note data freshness and source limitations
 
 ## Output
 
-Provide percentile bands (25th, 50th, 75th, 90th) for base, equity, and total comp. Include location adjustments and company-stage context.
+Give percentile bands only when the person's own figures support them. Otherwise leave that table out, and explain how to set a band. Include location and company-stage context.
 
 ```markdown
 ## Compensation Analysis: [Role/Scope]
 
-### Market Benchmarks
+### Market Benchmarks (only from data given)
 | Percentile | Base | Equity | Total Comp |
 |------------|------|--------|------------|
 | 25th | $[X] | $[X] | $[X] |
@@ -57,12 +56,12 @@ Provide percentile bands (25th, 50th, 75th, 90th) for base, equity, and total co
 | 75th | $[X] | $[X] | $[X] |
 | 90th | $[X] | $[X] | $[X] |
 
-**Sources:** [Each named, or "data you gave"]
+**Sources:** [What the person gave]
 
 ### Band Analysis (if data provided)
-| Employee | Current Base | Band Min | Band Mid | Band Max | Position |
+| Role | Current Base | Band Min | Band Mid | Band Max | Position |
 |----------|-------------|----------|----------|----------|----------|
-| [Name] | $[X] | $[X] | $[X] | $[X] | [Below/At/Above] |
+| [Job title] | $[X] | $[X] | $[X] | $[X] | [Below/At/Above] |
 
 ### Recommendations
 - [Specific compensation recommendations]

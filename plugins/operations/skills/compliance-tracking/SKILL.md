@@ -1,6 +1,6 @@
 ---
 name: compliance-tracking
-description: Track compliance requirements and audit readiness. Trigger with "compliance", "audit prep", "SOC 2", "ISO 27001", "GDPR", "regulatory requirement", or when the user needs help tracking, preparing for, or documenting compliance activities.
+description: Plan compliance requirements and audit readiness. Trigger with "compliance", "audit prep", "SOC 2", "ISO 27001", "GDPR", "regulatory requirement", or when the user needs help tracking, preparing for, or documenting compliance activities.
 license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking
@@ -10,6 +10,8 @@ metadata:
 # Compliance Tracking
 
 Help track compliance requirements, prepare for audits, and maintain regulatory readiness.
+
+Work from what the person says is in place. Rules differ by country and change, so tell them to check the current text or ask an adviser.
 
 ## Common Frameworks
 

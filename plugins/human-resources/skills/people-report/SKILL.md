@@ -1,6 +1,6 @@
 ---
 name: people-report
-description: Generate headcount, attrition, diversity, or org health reports. Use when pulling a headcount snapshot for leadership, analyzing turnover trends by team, preparing diversity representation metrics, or assessing span of control and flight risk across the org.
+description: Generate headcount, attrition, diversity, or org health reports. Works from figures the person pastes. Use when preparing a headcount snapshot for leadership, analyzing turnover trends by team, preparing diversity representation metrics, or assessing span of control and flight risk across the org.
 license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/people-report
@@ -53,7 +53,7 @@ Generate people analytics reports from your HR data. Analyze workforce data to s
 
 ## What I Need From You
 
-Paste or describe your data. Leave out names and ID numbers; they are not needed. Helpful fields:
+Paste or describe your data. Leave out names and ID numbers; they are not needed, and totals or grouped figures are enough for most reports. Helpful fields:
 - Department, team
 - Title, level, location
 - Start date, end date (if applicable)

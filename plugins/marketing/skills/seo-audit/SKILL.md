@@ -1,6 +1,6 @@
 ---
 name: seo-audit
-description: Run a comprehensive SEO audit — keyword research, on-page analysis, content gaps, technical checks, and competitor comparison. Use when assessing a site's SEO health, when finding keyword opportunities and content gaps competitors own, or when you need a prioritized action plan split into quick wins and strategic investments.
+description: Review pasted pages or SEO tool exports — keyword ideas, on-page analysis, content gaps, technical checks, and competitor comparison. Use when assessing a site's SEO health, when finding keyword opportunities and content gaps competitors own, or when you need a prioritized action plan split into quick wins and strategic investments.
 license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/seo-audit
@@ -9,7 +9,7 @@ metadata:
 
 # SEO audit
 
-Audit a website's SEO health, research keyword opportunities, identify content gaps, and benchmark against competitors. Produces a prioritized action plan a marketer can execute immediately.
+Review a website's SEO health from what the person pastes, suggest keyword opportunities, identify content gaps, and benchmark against competitors. Produces a prioritized action plan a marketer can execute immediately.
 
 Work from what the person pastes: page text, titles, page source, or an export from an SEO tool. Do not claim to have opened a site, measured its speed, or looked up a ranking or search volume. Mark every check that could not be made as "Not checked".
 
@@ -21,7 +21,7 @@ The person asks for an SEO audit, keyword research, content gap analysis, techni
 
 Gather the following from the user. If not provided, ask before proceeding:
 
-1. **URL or domain** — the site to audit, or a topic/keyword if running in keyword research mode
+1. **Material to review** — pasted page text or page source, or an export from an SEO tool. For keyword research, a topic is enough. An address alone is not, because the site cannot be opened
 
 2. **Audit type** — one of:
    - **Full site audit** — end-to-end SEO review covering all sections below
@@ -77,7 +77,7 @@ Identify what's missing from the user's content strategy:
 
 ### 4. Technical SEO Checklist
 
-Evaluate technical foundations that affect crawlability and rankings:
+Evaluate what the page source or export shows, and give the person the rest as checks to run:
 
 - **Page speed** — identify slow-loading pages and likely causes (large images, render-blocking scripts, excessive redirects)
 - **Mobile-friendliness** — responsive design, tap targets, font sizes, viewport configuration
@@ -90,7 +90,7 @@ Evaluate technical foundations that affect crawlability and rankings:
 
 ### 5. Competitor SEO Comparison
 
-For each competitor, compare:
+Only with figures or pages the person gives. For each competitor, compare:
 
 - **Keyword overlap** — keywords both sites rank for, and where each site ranks higher
 - **Keyword gaps** — terms the competitor ranks for that the user does not
@@ -116,7 +116,7 @@ Open with a 3-5 sentence summary of overall SEO health. Highlight:
 
 Opportunity score: high, medium, or low — based on the combination of search demand, difficulty, and relevance to the user's business.
 
-Include 15-25 keyword opportunities, sorted by opportunity score.
+Include up to 15 keyword ideas, sorted by opportunity score. Call the scores and difficulty estimates, and write "Not checked" for the ranking unless the person gave it.
 
 ### On-Page Issues Table
 
@@ -150,7 +150,7 @@ Status: Pass, Fail, Warning, or Not checked.
 | Dimension | Your Site | Competitor A | Competitor B | Winner |
 |-----------|-----------|--------------|--------------|--------|
 
-Include rows for: keyword count, content depth, publishing frequency, backlink signals, technical score, SERP feature presence.
+Leave this table out if there is nothing to compare, and write "Not checked" where a figure was not given. Possible rows: keyword count, content depth, publishing frequency, backlink signals, technical score, SERP feature presence.
 
 ### Prioritized Action Plan
 

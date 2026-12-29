@@ -9,7 +9,7 @@ metadata:
 
 # Status report
 
-Generate a polished status report for leadership or stakeholders. See the **risk-assessment** skill for risk matrix frameworks and severity definitions.
+Generate a polished status report for leadership or stakeholders. Use only facts the person gives, and ask for what is missing.
 
 ## Output
 

@@ -1,6 +1,6 @@
 ---
 name: content-creation
-description: Draft marketing content across channels — blog posts, social media, email newsletters, landing pages, press releases, and case studies. Use when writing any marketing content, when you need channel-specific formatting, SEO-optimized copy, headline options, or calls to action.
+description: Reference on marketing writing — how to structure each channel's content, headline and hook formulas, SEO basics, and calls to action. Use when somebody asks how to write or improve marketing content, rather than for a finished draft.
 license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/content-creation

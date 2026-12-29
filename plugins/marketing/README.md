@@ -17,7 +17,9 @@ Copied from the `marketing` plugin, version 1.2.0, in [anthropics/knowledge-work
 
 What Shamwari changed (each skill links to its original):
 
-- Took out everything that needs another company's service (calendars, HR systems, analytics and so on), and the command-line parts.
-- Where a skill looked things up on the web, it now works from what the person gives, and says what it could not check.
-- Changed some examples and benefits that only fit the United States.
-- Cut parts of the longest skills.
+- Took out everything that needs another company's service, the command-line parts and the setup notes.
+- Reworded skills that promised to find or look things up, so they work from what the person gives.
+- Search review and competitor brief: no longer claim to open sites or look up rankings, and mark what was not checked. The keyword list is shorter.
+- Campaign plan: cut the revenue-share budget method and the production times, and changed one example region.
+- Performance report: cut the section of metric definitions and benchmark figures, which named no sources, and added a rule not to guess missing numbers.
+- Content creation: its description now says it is a reference, so it does not compete with drafting content.

@@ -17,9 +17,7 @@ The person asks to review, check, or audit content against brand guidelines.
 
 ## Inputs
 
-1. **Content to review** — accept content in any of these forms:
-   - Pasted directly into the conversation
-   - Multiple pieces for batch review
+1. **Content to review** — pasted into the conversation, one piece or several
 
 2. **Brand guidelines** — if none were given, ask: "Do you have a brand style guide or voice guidelines I should review against? You can paste them or describe your brand voice. Otherwise, I'll do a general review for clarity, consistency, and professionalism."
 
@@ -74,7 +72,7 @@ Evaluate the content for:
 
 ### Legal and Compliance Flags (Always Checked)
 
-Regardless of whether brand guidelines are configured, flag:
+Regardless of whether brand guidelines were given, flag:
 - **Unsubstantiated claims** — superlatives ("best", "fastest", "only") without evidence or qualification
 - **Missing disclaimers** — financial claims, health claims, or guarantees that may need legal disclaimers
 - **Comparative claims** — comparisons to competitors that could be challenged

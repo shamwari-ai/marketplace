@@ -1,6 +1,6 @@
 ---
 name: competitive-brief
-description: Research competitors and generate a positioning and messaging comparison with content gaps, opportunities, and threats. Use when building sales battlecards, when finding positioning gaps and messaging angles competitors haven't claimed, or when a competitor makes a move and you need to assess the impact.
+description: Compare competitors from what the person pastes, and generate a positioning and messaging comparison with content gaps, opportunities, and threats. Use when building sales battlecards, when finding positioning gaps and messaging angles competitors haven't claimed, or when a competitor makes a move and you need to assess the impact.
 license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/competitive-brief
@@ -9,7 +9,7 @@ metadata:
 
 # Competitive Brief
 
-Research competitors and generate a structured competitive analysis comparing positioning, messaging, content strategy, and market presence.
+Generate a structured competitive analysis from what the person gives, comparing positioning, messaging, content strategy, and market presence.
 
 ## Trigger
 
@@ -44,9 +44,9 @@ Work from what the person pastes and from sources that can be named. Do not clai
 4. **Review sites and comparisons** — third-party comparisons, analyst mentions, customer review themes
 5. **Job postings** — hiring signals that indicate strategic direction (optional)
 
-### Research Sources
+### Where the Person Can Look
 
-Gather intelligence from these categories of sources:
+Suggest the few that matter most, and ask the person to paste what they find:
 
 #### Primary Sources (Direct from Competitor)
 - **Website**: homepage, product pages, pricing, about page, careers
@@ -69,7 +69,7 @@ Gather intelligence from these categories of sources:
 ### Research Cadence
 - **Deep competitive analysis**: quarterly (full research across all sources)
 - **Competitive monitoring**: monthly (scan for new announcements, content, messaging changes)
-- **Real-time alerts**: ongoing (set up alerts for competitor brand mentions, press, job postings)
+- **Real-time alerts**: ongoing (the person can set up alerts for competitor brand mentions, press, job postings)
 
 ## Competitive Brief Structure
 
@@ -321,7 +321,7 @@ Questions competitors might encourage prospects to ask you, with prepared respon
 
 ## Output
 
-Present the full competitive brief with clear formatting. Note the date of the research so the user knows the freshness of the data.
+Present the full competitive brief with clear formatting. Say that it rests on what the person gave, and list what is still "Not known".
 
 After the brief, ask:
 
