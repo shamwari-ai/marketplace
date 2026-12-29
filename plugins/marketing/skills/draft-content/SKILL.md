@@ -5,7 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/draft-content
   changed-by: Shamwari
-  when: "write a blog post, draft a blog post, blog post about, blog post on, social media post*, write a newsletter, draft a newsletter, newsletter about, press release*, landing page copy, write a case study, product description*, facebook post*, linkedin post*, instagram caption*, whatsapp message for customers"
+  when: "write a blog post, draft a blog post, blog post about, blog post on, write a social media post, write social media posts, draft a social media post, draft social media posts, write a newsletter, draft a newsletter, newsletter about, write a press release, draft a press release, landing page copy, write a case study, product description*, write a facebook post, draft a facebook post, write a linkedin post, draft a linkedin post, write an instagram caption, draft an instagram caption, whatsapp message for customers"
 ---
 
 # Draft Content

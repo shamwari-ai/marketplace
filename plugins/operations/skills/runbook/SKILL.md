@@ -5,7 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/runbook
   changed-by: Shamwari
-  when: "runbook*, run book*, step-by-step procedure*, escalation procedure*, on-call procedure*"
+  when: "runbook*, run book*, escalation procedure*, on-call procedure*"
 ---
 
 # Runbook

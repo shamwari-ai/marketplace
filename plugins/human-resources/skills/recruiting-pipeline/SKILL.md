@@ -5,7 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/recruiting-pipeline
   changed-by: Shamwari
-  when: "recruiting pipeline*, recruitment pipeline*, hiring pipeline*, candidate pipeline*, time to fill, stages of hiring, stages of recruitment"
+  when: "recruiting pipeline*, recruitment pipeline*, hiring pipeline*, candidate pipeline*, time-to-fill, stages of hiring, stages of recruitment"
 ---
 
 # Recruiting Pipeline

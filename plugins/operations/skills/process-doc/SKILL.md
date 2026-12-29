@@ -5,7 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/process-doc
   changed-by: Shamwari
-  when: "standard operating procedure*, sop, sops, document a process, process document*, raci"
+  when: "standard operating procedure*, write an sop, sop for, sops for, document a process, process document*, raci"
 ---
 
 # Process doc
