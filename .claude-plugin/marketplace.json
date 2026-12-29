@@ -1,0 +1,32 @@
+{
+  "name": "shamwari-marketplace",
+  "owner": {
+    "name": "Shamwari",
+    "email": "hello@shamwari.ai",
+    "url": "https://shamwari.ai"
+  },
+  "description": "Plugins checked by Shamwari: skills and MCP servers in open formats.",
+  "plugins": [
+    {
+      "name": "mzizi",
+      "displayName": "Mzizi",
+      "description": "Build apps and pages with the Mzizi design system. Seven skills and a free online tool that finds components, colours and guidance.",
+      "category": "design",
+      "homepage": "https://mzizi.dev",
+      "repository": "https://github.com/mzizi-dev/mzizi-plugin",
+      "license": "Apache-2.0",
+      "author": { "name": "Mzizi", "url": "https://mzizi.dev" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mzizi-dev/mzizi-plugin.git",
+        "path": "plugins/mzizi",
+        "sha": "bac5343e5127e5dcfaa7bf366ea4334d9eb59051"
+      },
+      "metadata": {
+        "canSee": "The words sent to its search. It needs no account.",
+        "contains": ["skills", "mcp"],
+        "mcpHosts": ["mcp.mzizi.dev"]
+      }
+    }
+  ]
+}

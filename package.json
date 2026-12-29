@@ -1,0 +1,10 @@
+{
+  "name": "shamwari-marketplace",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "check": "node scripts/validate.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
