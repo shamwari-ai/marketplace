@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/risk-assessment
   changed-by: Shamwari
+  when: "risk assessment*, risk register*, risk matrix*, assess the risk*, operational risk*"
 ---
 
 # Risk Assessment

@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/change-request
   changed-by: Shamwari
+  when: "change request*, change management plan*, rollback plan*, rollout plan*"
 ---
 
 # Change request

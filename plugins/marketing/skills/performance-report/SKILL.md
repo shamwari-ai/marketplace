@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/performance-report
   changed-by: Shamwari
+  when: "marketing report*, campaign results, campaign performance, marketing performance, marketing metrics, ad performance"
 ---
 
 # Performance Report

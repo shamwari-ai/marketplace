@@ -16,6 +16,8 @@ test("hidden characters are found, and ordinary text and emoji are not", () => {
   assert.ok(texts(JSON.parse('{"a":["\\u200b"]}')).some(hidden));
 });
 
+const words = new Map();
+
 for (const plugin of readdirSync(root).filter((name) => !name.startsWith("."))) {
   test(`${plugin} can be read by Shamwari`, () => {
     const at = new URL(`${plugin}/`, root);
@@ -44,6 +46,16 @@ for (const plugin of readdirSync(root).filter((name) => !name.startsWith("."))) 
         skill.startsWith(`---\nname: ${name}\ndescription: `),
         `${name}: name, description`,
       );
+      // Words that make Shamwari use the skill by itself: a quoted list parted by commas, each one long enough to mean something.
+      const when = /^---\n[^]*?\n {2}when: (.*)\n[^]*?---\n/.exec(skill)?.[1];
+      if (when) {
+        assert.match(when, /^"[^"\\]+"$/, `${name}: when is one quoted line`);
+        for (const word of when.slice(1, -1).split(", ")) {
+          assert.match(word, /^[a-z0-9][a-z0-9 /-]+\*?$/, `${name}: "${word}"`);
+          assert.ok(!words.has(word), `"${word}" is in ${name} and ${words.get(word)}`);
+          words.set(word, name);
+        }
+      }
       // Shamwari refuses a longer skill.
       assert.ok(skill.length <= 14000, `${name} is ${skill.length} characters`);
       assert.ok(!/~~|\$ARGUMENTS|CONNECTORS\.md/.test(skill), `${name}: leftovers`);
