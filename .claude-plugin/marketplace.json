@@ -27,6 +27,66 @@
         "contains": ["skills", "mcp", "commands", "agents"],
         "mcpHosts": ["mcp.mzizi.dev"]
       }
+    },
+    {
+      "name": "human-resources",
+      "displayName": "HR, adapted by Shamwari",
+      "description": "Hiring, onboarding, reviews, pay and people reports. Nine skills, adapted by Shamwari from Anthropic's HR plugin.",
+      "category": "productivity",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/main/plugins/human-resources",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": { "name": "Shamwari", "url": "https://shamwari.ai" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/human-resources",
+        "sha": "8733ece46868705b71dde4d92a1ef24a94ff1e3d"
+      },
+      "metadata": {
+        "canSee": "What you type or paste into the chat when one of its skills helps with the answer. It has no online tools and sends nothing to Anthropic or another company by itself. Leave out names, ID numbers and other private details of your staff.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "operations",
+      "displayName": "Operations, adapted by Shamwari",
+      "description": "Processes, runbooks, risks, suppliers, capacity and status reports. Nine skills, adapted by Shamwari from Anthropic's operations plugin.",
+      "category": "productivity",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/main/plugins/operations",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": { "name": "Shamwari", "url": "https://shamwari.ai" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/operations",
+        "sha": "8733ece46868705b71dde4d92a1ef24a94ff1e3d"
+      },
+      "metadata": {
+        "canSee": "What you type or paste into the chat when one of its skills helps with the answer. It has no online tools and sends nothing to Anthropic or another company by itself.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "marketing",
+      "displayName": "Marketing, adapted by Shamwari",
+      "description": "Campaigns, content, emails, brand and search reviews, and results. Eight skills, adapted by Shamwari from Anthropic's marketing plugin.",
+      "category": "marketing",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/main/plugins/marketing",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": { "name": "Shamwari", "url": "https://shamwari.ai" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/marketing",
+        "sha": "8733ece46868705b71dde4d92a1ef24a94ff1e3d"
+      },
+      "metadata": {
+        "canSee": "What you type or paste into the chat when one of its skills helps with the answer. It has no online tools and sends nothing to Anthropic or another company by itself.",
+        "contains": ["skills"]
+      }
     }
   ]
 }
