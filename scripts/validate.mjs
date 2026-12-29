@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 const NAME = /^(?!.*(--|\.\.))[a-z0-9]([a-z0-9.-]{0,62}[a-z0-9])?$/;
 const HOST = /^(?=.{1,253}$)([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/;
 const GITHUB = /^https:\/\/github\.com\/[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/;
-const KINDS = ["skills", "mcp"];
+const KINDS = ["skills", "mcp", "commands", "agents"];
 const FIELDS = [
   "name",
   "displayName",
@@ -88,7 +88,7 @@ export function problems(raw) {
       !m.contains.length ||
       m.contains.some((k) => !KINDS.includes(k))
     )
-      bad('metadata.contains must list "skills", "mcp" or both.');
+      bad(`metadata.contains must list one or more of: ${KINDS.join(", ")}.`);
     const hosts = Array.isArray(m.mcpHosts) ? m.mcpHosts : [];
     if (hosts.some((h) => typeof h !== "string" || !HOST.test(h)))
       bad("metadata.mcpHosts must hold plain host names.");

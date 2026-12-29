@@ -23,8 +23,8 @@
         "sha": "bac5343e5127e5dcfaa7bf366ea4334d9eb59051"
       },
       "metadata": {
-        "canSee": "The words sent to its search. It needs no account.",
-        "contains": ["skills", "mcp"],
+        "canSee": "What the AI looks up: search words, component names and colours. Documentation searches also go to docs.mzizi.dev. If you sign in to Mzizi, any reports you send. Looking things up needs no account.",
+        "contains": ["skills", "mcp", "commands", "agents"],
         "mcpHosts": ["mcp.mzizi.dev"]
       }
     }
