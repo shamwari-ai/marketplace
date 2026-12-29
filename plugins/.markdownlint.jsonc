@@ -1,0 +1,10 @@
+// Copied text keeps its author's layout, so a difference from the original is a real change.
+// Only spacing rules are off here. Every other rule still applies.
+{
+  "extends": "../.markdownlint.jsonc",
+  "MD022": false,
+  "MD032": false,
+  "MD036": false,
+  "MD058": false,
+  "MD060": false,
+}
