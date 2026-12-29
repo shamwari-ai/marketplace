@@ -1,0 +1,4 @@
+# The copied skills keep their authors' layout, so a difference from the original is a real change.
+plugins/*/skills/
+LICENSE
+*.yml

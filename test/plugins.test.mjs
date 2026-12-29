@@ -16,7 +16,7 @@ test("hidden characters are found, and ordinary text and emoji are not", () => {
   assert.ok(texts(JSON.parse('{"a":["\\u200b"]}')).some(hidden));
 });
 
-for (const plugin of readdirSync(root)) {
+for (const plugin of readdirSync(root).filter((name) => !name.startsWith("."))) {
   test(`${plugin} can be read by Shamwari`, () => {
     const at = new URL(`${plugin}/`, root);
     const files = readdirSync(at, { recursive: true }).filter((f) =>
@@ -26,7 +26,10 @@ for (const plugin of readdirSync(root)) {
       assert.match(file, ALLOWED, `${plugin} may not hold ${file}`);
       const text = readFileSync(new URL(file, at), "utf8");
       assert.ok(!hidden(text), `${file} has hidden characters`);
-      assert.ok(!/\$Format:|<!--/.test(text), `${file} has text that GitHub changes or a page hides`);
+      assert.ok(
+        !/\$Format:|<!--/.test(text),
+        `${file} has text that GitHub changes or a page hides`,
+      );
     }
     for (const file of ["plugin.json", "LICENSE", "README.md"])
       assert.ok(files.includes(file), `${plugin} needs ${file}`);
@@ -37,7 +40,10 @@ for (const plugin of readdirSync(root)) {
     assert.ok(skills.length > 0 && skills.length <= 30, "1 to 30 skills");
     for (const name of skills) {
       const skill = readFileSync(new URL(`skills/${name}/SKILL.md`, at), "utf8");
-      assert.ok(skill.startsWith(`---\nname: ${name}\ndescription: `), `${name}: name, description`);
+      assert.ok(
+        skill.startsWith(`---\nname: ${name}\ndescription: `),
+        `${name}: name, description`,
+      );
       // Shamwari refuses a longer skill.
       assert.ok(skill.length <= 14000, `${name} is ${skill.length} characters`);
       assert.ok(!/~~|\$ARGUMENTS|CONNECTORS\.md/.test(skill), `${name}: leftovers`);
