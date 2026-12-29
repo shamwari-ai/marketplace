@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/interview-prep
   changed-by: Shamwari
+  when: "interview questions to ask, questions to ask a candidate, give me interview questions, write interview questions, interview plan*, interview guide*, interview scorecard*, interview panel*, prepare to interview, how to interview a"
 ---
 
 # Interview Prep

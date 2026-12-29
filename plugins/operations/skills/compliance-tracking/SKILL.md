@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/compliance-tracking
   changed-by: Shamwari
+  when: "compliance checklist*, compliance plan*, audit prep*, prepare for an audit, audit readiness, soc 2, iso 27001, gdpr compliance"
 ---
 
 # Compliance Tracking

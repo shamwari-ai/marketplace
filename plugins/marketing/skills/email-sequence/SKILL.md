@@ -1,15 +1,16 @@
 ---
 name: email-sequence
-description: Design and draft multi-email sequences with full copy, timing, branching logic, exit conditions, and performance benchmarks. Use when building onboarding, lead nurture, re-engagement, win-back, or product launch flows, when you need a complete drip campaign with A/B test suggestions, or when mapping a sequence end-to-end with a flow diagram.
+description: Design and draft multi-email sequences with full copy, timing, branching logic, exit conditions, and what to measure. Use when building onboarding, lead nurture, re-engagement, win-back, or product launch flows, when you need a complete drip campaign with A/B test suggestions, or when mapping a sequence end-to-end with a flow diagram.
 license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/email-sequence
   changed-by: Shamwari
+  when: "email sequence*, drip campaign*, welcome email*, email series, nurture email*, re-engagement email*, onboarding email*"
 ---
 
 # Email Sequence
 
-Design and draft complete email sequences with full copy, timing, branching logic, and performance benchmarks for any lifecycle or campaign use case.
+Design and draft complete email sequences with full copy, timing, branching logic, and what to measure for any lifecycle or campaign use case.
 
 ## Trigger
 
@@ -103,18 +104,9 @@ Define the flow control for the sequence:
 - **Re-entry rules** — can someone re-enter the sequence? Under what conditions? (e.g., "if a user churns again 90 days later, re-enter the win-back sequence")
 - **Suppression rules** — do not send if the recipient is already in another active sequence, has unsubscribed from marketing, or has contacted support in the last 48 hours
 
-### 4. Performance Benchmarks
+### 4. What to Measure
 
-Provide expected benchmarks based on the sequence type so the user can set targets:
-
-| Metric | Onboarding | Lead Nurture | Re-engagement | Win-back |
-|--------|-----------|--------------|---------------|----------|
-| Open rate | 50-70% | 20-30% | 15-25% | 15-20% |
-| Click-through rate | 10-20% | 3-7% | 2-5% | 2-4% |
-| Conversion rate | 15-30% | 2-5% | 3-8% | 1-3% |
-| Unsubscribe rate | <0.5% | <0.5% | 1-2% | 1-3% |
-
-Adjust benchmarks based on industry and audience if the user has provided that context.
+Name the few numbers that show whether the sequence works: open rate, click-through rate, conversion rate and unsubscribe rate. Set targets from the person's own past emails. Without those, say that there are none to compare with, and use the first send as the starting point. Do not quote industry averages.
 
 ## Sequence Type Templates
 

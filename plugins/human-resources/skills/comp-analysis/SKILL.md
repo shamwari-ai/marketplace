@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/comp-analysis
   changed-by: Shamwari
+  when: "salary band*, pay band*, salary benchmark*, compensation analysis, comp analysis, compare salaries, what should we pay, equity grant*, is this offer competitive"
 ---
 
 # Comp analysis

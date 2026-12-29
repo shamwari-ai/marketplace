@@ -25,3 +25,4 @@ What Shamwari changed (each skill links to its original):
 - Offer letters: other kinds of employment, and a reminder to check the country's labour law.
 - Policies: benefits and examples no longer only fit the United States. Two example cities in pay analysis changed too.
 - Performance reviews: the three kinds of review are listed in words in place of commands.
+- Added `when` to each skill: the words in a question that make Shamwari use it by itself.

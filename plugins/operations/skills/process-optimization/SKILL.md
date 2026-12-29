@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/process-optimization
   changed-by: Shamwari
+  when: "improve a process, process improvement*, streamline the process*, process bottleneck*, make the process faster, make a process faster, fix a slow process"
 ---
 
 # Process Optimization

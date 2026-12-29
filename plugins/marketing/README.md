@@ -22,4 +22,6 @@ What Shamwari changed (each skill links to its original):
 - Search review and competitor brief: no longer claim to open sites or look up rankings, and mark what was not checked. The keyword list is shorter.
 - Campaign plan: cut the revenue-share budget method and the production times, and changed one example region.
 - Performance report: cut the section of metric definitions and benchmark figures, which named no sources, and added a rule not to guess missing numbers.
+- Email sequences: cut a table of expected rates, which named no sources.
 - Content creation: its description now says it is a reference, so it does not compete with drafting content.
+- Added `when` to each skill: the words in a question that make Shamwari use it by itself. `content-creation` has none, because it is a reference to pick by hand.

@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/people-report
   changed-by: Shamwari
+  when: "attrition rate*, staff attrition, employee attrition, staff turnover, employee turnover, headcount report*, diversity report*, people report*, span of control"
 ---
 
 # People report

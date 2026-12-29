@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/brand-review
   changed-by: Shamwari
+  when: "brand review*, brand voice, brand guideline*, style guide review, review this copy, is this on brand"
 ---
 
 # Brand Review

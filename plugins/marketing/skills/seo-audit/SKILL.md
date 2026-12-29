@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/seo-audit
   changed-by: Shamwari
+  when: "seo audit*, improve seo, improve the seo, seo for, seo plan*, seo checklist*, keyword research, meta description*, search ranking*, rank on google, search engine optimisation, search engine optimization"
 ---
 
 # SEO audit

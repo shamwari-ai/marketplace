@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/vendor-review
   changed-by: Shamwari
+  when: "vendor review*, supplier review*, compare suppliers, compare vendors, evaluate a supplier, evaluate a vendor, choose a supplier, vendor proposal*, supplier proposal*, supplier quote*"
 ---
 
 # Vendor review

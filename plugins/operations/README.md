@@ -23,3 +23,4 @@ What Shamwari changed (each skill links to its original):
 - Compliance: added national data protection law to the table, and advice to check the current rules.
 - Status reports: uses only facts the person gives, and no longer points to another skill.
 - Runbooks: fixed the layout of the template.
+- Added `when` to each skill: the words in a question that make Shamwari use it by itself.

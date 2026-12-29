@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   adapted-from: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/org-planning
   changed-by: Shamwari
+  when: "org chart*, org design, organisation chart*, organization chart*, headcount plan*, team structure for, structure a team, reporting line*"
 ---
 
 # Org Planning
