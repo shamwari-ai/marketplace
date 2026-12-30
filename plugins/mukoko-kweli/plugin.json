@@ -1,0 +1,12 @@
+{
+  "name": "mukoko-kweli",
+  "displayName": "Mukoko Kweli",
+  "version": "0.1.0",
+  "description": "Discover places and businesses using available public location information and verified context.",
+  "author": {
+    "name": "Shamwari",
+    "url": "https://shamwari.ai"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/shamwari-ai/marketplace"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "engineering",
+  "displayName": "Engineering",
+  "version": "1.2.1-shamwari.1",
+  "description": "Architecture, code review, debugging, test planning, release readiness and incident review. Adapted from Anthropic’s Engineering plugin. Skills only.",
+  "author": {
+    "name": "Shamwari",
+    "url": "https://shamwari.ai"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/shamwari-ai/marketplace"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "small-business",
+  "displayName": "Small Business",
+  "version": "1.35.4-shamwari.1",
+  "description": "Business snapshots, cash-flow scenarios, invoice follow-up drafts, inventory planning and lead prioritisation. Adapted from Anthropic’s Small Business plugin. Skills only.",
+  "author": {
+    "name": "Shamwari",
+    "url": "https://shamwari.ai"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/shamwari-ai/marketplace"
+}
