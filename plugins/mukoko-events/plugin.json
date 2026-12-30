@@ -1,0 +1,12 @@
+{
+  "name": "mukoko-events",
+  "displayName": "Mukoko Events",
+  "version": "0.1.0",
+  "description": "Discover public events and compare verified dates, venues and organizer information.",
+  "author": {
+    "name": "Shamwari",
+    "url": "https://shamwari.ai"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/shamwari-ai/marketplace"
+}

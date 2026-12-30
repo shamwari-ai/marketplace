@@ -1,0 +1,12 @@
+{
+  "name": "shamwari-github",
+  "displayName": "Shamwari GitHub",
+  "version": "0.1.0",
+  "description": "Plan repository work, inspect changes and prepare reviews using only explicitly authorized repositories.",
+  "author": {
+    "name": "Shamwari",
+    "url": "https://shamwari.ai"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/shamwari-ai/marketplace"
+}

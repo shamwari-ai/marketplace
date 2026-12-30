@@ -1,0 +1,12 @@
+{
+  "name": "mukoko-weather",
+  "displayName": "Mukoko Weather",
+  "version": "0.1.0",
+  "description": "Interpret forecasts, measured observations and agricultural weather insights with source and freshness context.",
+  "author": {
+    "name": "Shamwari",
+    "url": "https://shamwari.ai"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/shamwari-ai/marketplace"
+}

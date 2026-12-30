@@ -1,0 +1,12 @@
+{
+  "name": "mukoko-news",
+  "displayName": "Mukoko News",
+  "version": "0.1.0",
+  "description": "Find and summarize news with source attribution, dates and careful handling of uncertain claims.",
+  "author": {
+    "name": "Shamwari",
+    "url": "https://shamwari.ai"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/shamwari-ai/marketplace"
+}
