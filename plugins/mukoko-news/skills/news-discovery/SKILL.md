@@ -6,7 +6,7 @@ license: Apache-2.0
 
 # News discovery
 
-Use Mukoko News articles already available to the person or through an authorized first-party news capability. The public app is https://news.mukoko.com.
+Use Mukoko News articles already available to the person or through an authorized first-party news capability. The public app is <https://news.mukoko.com>.
 
 - Distinguish publication dates, update dates and when events happened. Include linked primary sources when available.
 - Separate reported claims from independently supported facts. Do not infer agreement merely because multiple outlets repeat a report.

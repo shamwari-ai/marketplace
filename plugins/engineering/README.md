@@ -3,6 +3,7 @@
 Architecture, code review, debugging, test planning, release readiness and incident review.
 
 Skills:
+
 - architecture
 - code-review
 - debug

@@ -48,9 +48,7 @@
       },
       "metadata": {
         "canSee": "What you share in chat when an implementation skill helps. The skills package has no online tools or executable lifecycle scripts. It does not connect an account.",
-        "contains": [
-          "skills"
-        ]
+        "contains": ["skills"]
       }
     },
     {

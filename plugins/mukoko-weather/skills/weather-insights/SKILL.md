@@ -6,7 +6,7 @@ license: Apache-2.0
 
 # Weather insights
 
-Use Mukoko Weather data already available to the person or through an authorized first-party weather capability. The public app is https://weather.mukoko.com.
+Use Mukoko Weather data already available to the person or through an authorized first-party weather capability. The public app is <https://weather.mukoko.com>.
 
 - Identify a place and time horizon. State the time zone, source, update time, uncertainty and units when available.
 - Keep forecasts, modeled rainfall and measured observations distinct. Missing observations are unknown, not zero. Describe warnings and risk without claiming precision the data does not offer.

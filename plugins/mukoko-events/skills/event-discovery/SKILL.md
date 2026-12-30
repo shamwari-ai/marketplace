@@ -6,7 +6,7 @@ license: Apache-2.0
 
 # Event discovery
 
-Use public Mukoko Events listings already available to the person or through an authorized first-party events capability. The public app is https://events.mukoko.com.
+Use public Mukoko Events listings already available to the person or through an authorized first-party events capability. The public app is <https://events.mukoko.com>.
 
 - Check event date, time zone, location, organizer, availability and source freshness. Mark conflicting or unknown event details.
 - Link to the official listing or organizer where available; do not claim an unverified registration or ticket.

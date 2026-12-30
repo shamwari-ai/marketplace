@@ -3,6 +3,7 @@
 Business snapshots, cash-flow scenarios, invoice follow-up drafts, inventory planning and lead prioritisation.
 
 Skills:
+
 - business-pulse
 - cash-flow-snapshot
 - invoice-chase
