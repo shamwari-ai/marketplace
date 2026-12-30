@@ -15,7 +15,10 @@
       "homepage": "https://mzizi.dev",
       "repository": "https://github.com/mzizi-dev/mzizi-plugin",
       "license": "Apache-2.0",
-      "author": { "name": "Mzizi", "url": "https://mzizi.dev" },
+      "author": {
+        "name": "Mzizi",
+        "url": "https://mzizi.dev"
+      },
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/mzizi-dev/mzizi-plugin.git",
@@ -36,7 +39,10 @@
       "homepage": "https://github.com/shamwari-ai/marketplace/tree/main/plugins/human-resources",
       "repository": "https://github.com/shamwari-ai/marketplace",
       "license": "Apache-2.0",
-      "author": { "name": "Shamwari", "url": "https://shamwari.ai" },
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/shamwari-ai/marketplace.git",
@@ -56,7 +62,10 @@
       "homepage": "https://github.com/shamwari-ai/marketplace/tree/main/plugins/operations",
       "repository": "https://github.com/shamwari-ai/marketplace",
       "license": "Apache-2.0",
-      "author": { "name": "Shamwari", "url": "https://shamwari.ai" },
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/shamwari-ai/marketplace.git",
@@ -76,7 +85,10 @@
       "homepage": "https://github.com/shamwari-ai/marketplace/tree/main/plugins/marketing",
       "repository": "https://github.com/shamwari-ai/marketplace",
       "license": "Apache-2.0",
-      "author": { "name": "Shamwari", "url": "https://shamwari.ai" },
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/shamwari-ai/marketplace.git",
@@ -85,6 +97,167 @@
       },
       "metadata": {
         "canSee": "What you type or paste into the chat when one of its skills helps with the answer. It has no online tools and sends nothing to Anthropic or another company by itself.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "shamwari-github",
+      "displayName": "Shamwari GitHub",
+      "description": "Plan repository work, inspect changes and prepare reviews using explicitly authorized repositories. One skill only; no connection, repository permission or GitHub write authority.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/0b9c0ea25fd34d51b927493862761e3e82cc5e7f/plugins/shamwari-github",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/shamwari-github",
+        "sha": "0b9c0ea25fd34d51b927493862761e3e82cc5e7f"
+      },
+      "metadata": {
+        "canSee": "What you supply in chat or separately authorize within the host. This skills-only package has no online tools, credential access, commands or automatic actions, and does not connect an account.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "mukoko-weather",
+      "displayName": "Mukoko Weather",
+      "description": "Interpret forecasts, measured observations and agricultural weather insights. One skill only; uses supplied or separately authorized weather context.",
+      "category": "productivity",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/0b9c0ea25fd34d51b927493862761e3e82cc5e7f/plugins/mukoko-weather",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/mukoko-weather",
+        "sha": "0b9c0ea25fd34d51b927493862761e3e82cc5e7f"
+      },
+      "metadata": {
+        "canSee": "What you supply in chat or separately authorize within the host. This skills-only package has no online tools, credential access, commands or automatic actions, and does not connect an account.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "mukoko-news",
+      "displayName": "Mukoko News",
+      "description": "Summarize news with source attribution and uncertainty. One skill only; uses supplied or separately authorized news context.",
+      "category": "productivity",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/0b9c0ea25fd34d51b927493862761e3e82cc5e7f/plugins/mukoko-news",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/mukoko-news",
+        "sha": "0b9c0ea25fd34d51b927493862761e3e82cc5e7f"
+      },
+      "metadata": {
+        "canSee": "What you supply in chat or separately authorize within the host. This skills-only package has no online tools, credential access, commands or automatic actions, and does not connect an account.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "mukoko-events",
+      "displayName": "Mukoko Events",
+      "description": "Discover public events and compare dates, venues and organizer information. One skill only; no booking or event management.",
+      "category": "productivity",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/0b9c0ea25fd34d51b927493862761e3e82cc5e7f/plugins/mukoko-events",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/mukoko-events",
+        "sha": "0b9c0ea25fd34d51b927493862761e3e82cc5e7f"
+      },
+      "metadata": {
+        "canSee": "What you supply in chat or separately authorize within the host. This skills-only package has no online tools, credential access, commands or automatic actions, and does not connect an account.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "mukoko-kweli",
+      "displayName": "Mukoko Kweli",
+      "description": "Find places and businesses from supplied or separately authorized public location context. One skill only; no submissions or booking.",
+      "category": "productivity",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/0b9c0ea25fd34d51b927493862761e3e82cc5e7f/plugins/mukoko-kweli",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/mukoko-kweli",
+        "sha": "0b9c0ea25fd34d51b927493862761e3e82cc5e7f"
+      },
+      "metadata": {
+        "canSee": "What you supply in chat or separately authorize within the host. This skills-only package has no online tools, credential access, commands or automatic actions, and does not connect an account.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "engineering",
+      "displayName": "Engineering",
+      "description": "Architecture, code review, debugging, test planning, release readiness and incident review. Six skills, adapted by Shamwari from Anthropic’s Engineering plugin.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/0b9c0ea25fd34d51b927493862761e3e82cc5e7f/plugins/engineering",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/engineering",
+        "sha": "0b9c0ea25fd34d51b927493862761e3e82cc5e7f"
+      },
+      "metadata": {
+        "canSee": "What you supply in chat or separately authorize within the host. This skills-only package has no online tools, credential access, commands or automatic actions, and does not connect an account.",
+        "contains": ["skills"]
+      }
+    },
+    {
+      "name": "small-business",
+      "displayName": "Small Business",
+      "description": "Business snapshots, cash-flow scenarios, invoice drafts, inventory and lead prioritisation. Five skills, adapted by Shamwari from Anthropic’s Small Business plugin.",
+      "category": "productivity",
+      "homepage": "https://github.com/shamwari-ai/marketplace/tree/0b9c0ea25fd34d51b927493862761e3e82cc5e7f/plugins/small-business",
+      "repository": "https://github.com/shamwari-ai/marketplace",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Shamwari",
+        "url": "https://shamwari.ai"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shamwari-ai/marketplace.git",
+        "path": "plugins/small-business",
+        "sha": "0b9c0ea25fd34d51b927493862761e3e82cc5e7f"
+      },
+      "metadata": {
+        "canSee": "What you supply in chat or separately authorize within the host. This skills-only package has no online tools, credential access, commands or automatic actions, and does not connect an account.",
         "contains": ["skills"]
       }
     }
